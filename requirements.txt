@@ -1,4 +1,4 @@
 streamlit
-scipy
 matplotlib
 numpy
+scipy
